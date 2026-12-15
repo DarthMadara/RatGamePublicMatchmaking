@@ -1,0 +1,157 @@
+{
+  "ZIP": "PublicMatchmaking-0.3.0.zip",
+  "SHA256": "E7BF4E2D11FEA06900A6FB48768A65C20F31482C1F5BFE69C9A7E37264DE3DCB",
+  "Files": [
+    {
+      "Path": "BepInEx/plugins/RatGamePublicMatchmaking/RatGamePublicMatchmaking.dll",
+      "Bytes": 148992,
+      "SHA256": "83BF8CC1124527575BE07C78DC07C3AC90A5728A719E4F9D687A76DAEBFEBA83"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/AI-USAGE-DISCLOSURE.txt",
+      "Bytes": 480,
+      "SHA256": "1BFDBC4034BBD34C5674CE13D7C898408B65ACB7F41C17B141F7272E808FD041"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/CHANGELOG.txt",
+      "Bytes": 541,
+      "SHA256": "4AB12271AC09940CDC1E448D8B275876D61F10C8FCFD8CAD7B21B720A5431673"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/COMPATIBILITY-AND-LIMITATIONS.txt",
+      "Bytes": 3502,
+      "SHA256": "C9ED1A1DF9F807A830D26B5C3F1E7E3571282A4413E9295F64482D60167198F5"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/CONFIGURATION.txt",
+      "Bytes": 1262,
+      "SHA256": "AD4042998CE7315DA29B862CB804C4ABC0BA5BC2DF4252D82D0667E68092CFB4"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/INSTALL-UPGRADE-UNINSTALL.txt",
+      "Bytes": 3141,
+      "SHA256": "0A14C4E47A43EAB3964C28D353C4A7F9ACED727401E5B9924E5DE45C866A1221"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/LICENSE.txt",
+      "Bytes": 1062,
+      "SHA256": "B69CC41DF3E013E7DB96640B4E341BAA8CA2CFBBB71FFF7E12C512145D5A535F"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/README.txt",
+      "Bytes": 1362,
+      "SHA256": "454BAA7ECBEA5748184BE0EF1BBE3E895472F010AF9D66A7137BB4AFA30B0B36"
+    },
+    {
+      "Path": "docs/PublicMatchmaking/SHA256SUMS.txt",
+      "Bytes": 902,
+      "SHA256": "DEFED21EB5C68842385AB7BEAE8BA6EA179E26FA3A4D5B85DDEBACCF43351B13"
+    }
+  ],
+  "Source": [
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/NuGet.Config",
+      "SHA256": "2142CFB2DFA2C7FEEFBE40FABCC68B0DFECADAFA99A1DB9B70239D977CF2A7EF"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/ActivityPolicy.cs",
+      "SHA256": "21F9A025FCA921CD281F5CDA410F46541E5F5065C32B285CC87242D3654D61DA"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/BanStore.cs",
+      "SHA256": "FFCC3774174DE9E62B29CAE54BE9FB245BE6F3CEB9AF3EDD8A34076A7A4F76D4"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/Browser.cs",
+      "SHA256": "3CD0CE4F0B7CF29EDEE62626938AAA3970BFE39058DF1D4F5946882267AE7342"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/CommunityAdvertisement.cs",
+      "SHA256": "211FBF21A95A76022705949F2EC4585C773F10D8DAADEC904C7E40A7F08CD027"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/CommunityBrowser.cs",
+      "SHA256": "08D6576927A9141B81EE5AA18DA927C7ACEE0EEBDB979BDE8693E0985EC50913"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/CommunityHost.cs",
+      "SHA256": "CB60638BE73E77E329F70EB308A942EC0DD3087920D59B708BCC5CD8D8F27DEE"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/DecemberContracts.cs",
+      "SHA256": "0635302261A341EC40B275355C34B4B785C863EC077AF97C0359CD6F49AE1300"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/Diagnostics.cs",
+      "SHA256": "E7D3AC43E21F88923EF6DB921401847CE33EB5C6812F8970942DF80F33E03C43"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/HostLifecycle.cs",
+      "SHA256": "C54F12156FD866B3B0D6F1C9708695A328245E33B3179EE7D5E7456AEF77DA42"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/HostPhase.cs",
+      "SHA256": "909ED89601F83BEC674391F164278EF844D58EB1ED02EC8331731D8FCA9D2D3C"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/Joining.cs",
+      "SHA256": "3C68FEDC2572778FC4FAABAAA7D5DD249F3FC16A0D37D1C69A2401F5C37FD0AF"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/LobbyListResults.cs",
+      "SHA256": "2D9AC544EA987C28C10396CE36D8CC54A6EE2417ED9998BC18CDD3A427F690BB"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/Moderation.cs",
+      "SHA256": "1E63B013B53BCB3D205BED1E54F071805CA9FAD500182041172CE16CA760CE4F"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/ModerationPolicy.cs",
+      "SHA256": "F805C1974B589F6C0E7DBC0E35CF59F2494E9BD4FB92E2A8B87310C708E7DF9D"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/ModerationUi.cs",
+      "SHA256": "FB4606AB0C816E6D0D9A2FC163E6BF42B412DE7AEB5AA925BA42D1853696EEAA"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/NativeUi.cs",
+      "SHA256": "74B3A492A543D5BB4AB899CFA0593F46A8C847596D3751650332D4F26D1AF0E0"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/Patches.cs",
+      "SHA256": "4CD9F8D4B318EE53D70B8EE7F83F1B39714B8D09A3581BE7800D1B5D1756708B"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/Plugin.cs",
+      "SHA256": "B0BF00EB3CEF16A3B186538E80C7B2BE1011A308FB67CB36D7569800FC10E443"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/RatGamePublicMatchmaking.csproj",
+      "SHA256": "BE30FEE4A62DB18508637BE462987F55F128F45CE22670FE1FE9BC98CA808A4E"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/Safety.cs",
+      "SHA256": "67BB71DBE248D3BFE46D3D35F01DA8E0CC8D48082A1DEC81628F68C5614D5EE5"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/SteamConnections.cs",
+      "SHA256": "E9EC2F6859E40659DB1022C4620781BBA63D07791B4700055A09DDAD3A97440A"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/SteamLobbyDiscovery.cs",
+      "SHA256": "CFB6307C98B1ED92AD04A3EEDFE9CB792613AEC852FE08A8012D7BCEBB8E5D99"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/TitleBrowser.cs",
+      "SHA256": "F2A96676F03DD49E5B765BC5E65D351D1F448CF2CBBEF89D8AA26A89171F8CAE"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/UiInspection.cs",
+      "SHA256": "F12B2C6FFD16183D4420A10B0264EB331B1BB190EEDA3E5AAA0B491A161CDA4A"
+    },
+    {
+      "Path": "Source/RatGamePublicMatchmaking-v0.3.0/src/UiPresentation.cs",
+      "SHA256": "4A8AFCFFCD7E92779E73A5772C1899A9B14F8468661F7E9316D805DBAF4FB1E1"
+    }
+  ]
+}

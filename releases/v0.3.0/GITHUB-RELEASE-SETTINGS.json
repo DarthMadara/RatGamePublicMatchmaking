@@ -1,0 +1,13 @@
+{
+  "tag_name": "v0.3.0",
+  "name": "Public Matchmaking v0.3.0 \u2014 Stable",
+  "draft": false,
+  "prerelease": false,
+  "body_file": "GITHUB-RELEASE.txt",
+  "assets": [
+    "PublicMatchmaking-0.3.0.zip",
+    "PublicMatchmaking-0.3.0.zip.sha256"
+  ],
+  "repository": "DarthMadara/RatGamePublicMatchmaking",
+  "make_latest": "true"
+}

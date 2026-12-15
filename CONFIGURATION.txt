@@ -1,0 +1,21 @@
+CONFIGURATION AND TROUBLESHOOTING
+BepInEx/config/local.ratgame.publicmatchmaking.cfg is created/read by the mod.
+New-install defaults:
+ [Hosting]
+ PublicHosting = false
+ [Diagnostics]
+ Detailed = false
+ NativeUiTools = false
+Use the in-game Public Hosting control to opt in for your hosted lobby. Native
+visibility selection and explicit Off retain the existing withdrawal behavior.
+F8 opens the optional diagnostics panel. Detailed=true enables local build,
+host/discovery/join tracing. NativeUiTools enables development hierarchy/command
+tools; leave it false for ordinary play. Errors and essential status messages
+remain available with Detailed=false. Turn detailed options off after diagnosis.
+Close the game before editing files. Existing saved settings are retained on
+upgrade, including PublicHosting=true; new defaults do not reset user choices.
+Host bans remain at BepInEx/config/local.ratgame.publicmatchmaking/bans.v1.xml
+and its .bak backup. Use the existing host Kick/Ban/Unban controls. Keep both ban
+files and the configuration private. Never replace them with another user's data.
+For support provide build/mod versions and redacted logs, not a complete private
+configuration/ban directory. BepInEx log locations/settings depend on your loader.

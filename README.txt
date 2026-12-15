@@ -1,36 +1,22 @@
-Rat Game Public Matchmaking v0.2.0 - Host Moderation
-Created by Madara. Unofficial community mod for Rat Game by Sokpop Collective.
+PUBLIC MATCHMAKING 0.3.0 - STABLE
+By Madara | MIT | unofficial, no Sokpop endorsement
 
-Opt-in Public Hosting and a Public Lobbies browser, plus host-only Manage Players,
-Kick, confirmed persistent host-local Steam ID bans, Manage Bans and individual
-Unban. Moderation also works with Public Hosting OFF. No core gameplay changes.
+Public lobby hosting/discovery, nearby Community Activity, Hangout-aware activity,
+native UI integration and host-local Kick/Ban/Unban moderation. Public Hosting
+defaults OFF and is an explicit host choice. Native game mechanics are retained.
+This mod is independently installable and does not require Rat Speak. Each PC
+that wants these additional browser/hosting controls installs Public Matchmaking.
 
-Read START HERE.txt and INSTALL.txt. Windows x64 Steam Rat Game build 26403247 and
-BepInEx 5.4.23.5 Windows x64 are required. The loader is a separate prerequisite;
-new users do not need the previous beta. Existing users replace only the plugin
-DLL while the game is closed, keeping configuration and bans. Launch via Steam.
+SUPPORTED ENVIRONMENT
+Rat Game on Windows x64, Steam build 27255890. Tested loader: BepInEx 5.4.23.5
+(x64, Mono). The game's Unity version is 6000.2.6f1. Use the exact supported game
+build; compatibility guards deliberately refuse unknown native assemblies/builds.
+BepInEx, Harmony and all game/Unity/Dissonance/FMOD assemblies are external
+prerequisites. They are not bundled. BepInEx 6, other operating systems, other
+Steam builds, modified native assemblies and other mod combinations are unverified.
+Official loader project: https://github.com/BepInEx/BepInEx
 
-November 22, 2026 - First confirmed organic public matchmaking session:
-During testing with Eric, an unrelated player discovered the public lobby, joined
-and played two games. Madara confirms successful Kick, Ban and Unban with two Steam
-accounts on the corrected development implementation. Stable version stamping is
-verified to preserve that implementation. The new stamped DLL has no separate live
-session. See Validation/TEST-SUMMARY.txt and KNOWN LIMITATIONS.txt for exact scope.
-
-Project/source and release history:
-https://github.com/DarthMadara/RatGamePublicMatchmaking
-Release: https://github.com/DarthMadara/RatGamePublicMatchmaking/releases/tag/v0.2.0
-Previous: https://github.com/DarthMadara/RatGamePublicMatchmaking/releases/tag/v0.1.0-beta.1
-
-AI Usage Disclosure
-OpenAI Codex assisted with programming, debugging, and code review for this mod.
-No AI-generated artwork, textures, 3D models, audio, or other game assets were
-created or used. The mod's interface reuses UI elements and assets from the
-player's existing Rat Game installation to remain consistent with the game's
-visual style; those assets are not newly generated or redistributed as original
-artwork. This commitment applies to all future updates. No third-party asset packs.
-
-Rat Game is developed by Sokpop Collective. This mod is unofficial, without
-affiliation, approval or endorsement by Sokpop Collective. No proprietary game
-assets or original game assemblies are distributed. Original mod code is MIT
-licensed; see LICENSE.txt and THIRD_PARTY_NOTICES.txt.
+Read INSTALL-UPGRADE-UNINSTALL.txt before replacing an existing installation.
+See CONFIGURATION.txt and COMPATIBILITY-AND-LIMITATIONS.txt for defaults, supported
+pairs, observed live coverage and remaining limitations. SHA256SUMS.txt hashes
+every other file in this ZIP; the checksum file excludes itself.

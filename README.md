@@ -1,72 +1,123 @@
-# Rat Game Public Matchmaking
+# Public Matchmaking v0.3.0 — Stable
 
-**Unofficial Rat Game mod by Madara** · **v0.2.0** · Windows x64 / Steam
+By **Madara**. Unofficial community mod; no Sokpop endorsement. MIT licensed.
 
-Adds opt-in **Public Hosting**, a native-style **Public Lobbies** browser, and host-only moderation (**Kick**, persistent host-local **Ban**, and **Unban**) to Rat Game.
+Public lobby hosting/discovery, nearby Community Activity, Hangout-aware activity,
+native UI integration and host-local Kick/Ban/Unban moderation. Public Hosting
+defaults OFF and is an explicit host choice. Native game mechanics are retained.
+This mod is independently installable and does not require Rat Speak. Each PC
+that wants these additional browser/hosting controls installs Public Matchmaking.
 
-## Download
+## Compatibility and installation
 
-**[Download v0.2.0 from GitHub Releases](https://github.com/DarthMadara/RatGamePublicMatchmaking/releases/tag/v0.2.0)**
+SUPPORTED ENVIRONMENT
+Rat Game on Windows x64, Steam build 27255890. Tested loader: BepInEx 5.4.23.5
+(x64, Mono). The game's Unity version is 6000.2.6f1. Use the exact supported game
+build; compatibility guards deliberately refuse unknown native assemblies/builds.
+BepInEx, Harmony and all game/Unity/Dissonance/FMOD assemblies are external
+prerequisites. They are not bundled. BepInEx 6, other operating systems, other
+Steam builds, modified native assemblies and other mod combinations are unverified.
+Official loader project: https://github.com/BepInEx/BepInEx
 
-Choose the attached **`RatGamePublicMatchmaking-v0.2.0.zip`**. **Do not use GitHub's automatically generated “Source code” ZIP as an installer.**
+With the game closed, extract `PublicMatchmaking-0.3.0.zip` into the game folder. Replace only this mod's DLL; keep configurations and bans. Back up old DLLs outside `BepInEx/plugins`. Do not install duplicate private builds. See the included install/configuration/uninstall instructions.
 
-[Previous v0.1.0 beta release](https://github.com/DarthMadara/RatGamePublicMatchmaking/releases/tag/v0.1.0-beta.1) remains available.
+## Defaults and upgrade notes
 
-## Features
+CONFIGURATION AND TROUBLESHOOTING
+BepInEx/config/local.ratgame.publicmatchmaking.cfg is created/read by the mod.
+New-install defaults:
+ [Hosting]
+ PublicHosting = false
+ [Diagnostics]
+ Detailed = false
+ NativeUiTools = false
+Use the in-game Public Hosting control to opt in for your hosted lobby. Native
+visibility selection and explicit Off retain the existing withdrawal behavior.
+F8 opens the optional diagnostics panel. Detailed=true enables local build,
+host/discovery/join tracing. NativeUiTools enables development hierarchy/command
+tools; leave it false for ordinary play. Errors and essential status messages
+remain available with Detailed=false. Turn detailed options off after diagnosis.
+Close the game before editing files. Existing saved settings are retained on
+upgrade, including PublicHosting=true; new defaults do not reset user choices.
+Host bans remain at BepInEx/config/local.ratgame.publicmatchmaking/bans.v1.xml
+and its .bak backup. Use the existing host Kick/Ban/Unban controls. Keep both ban
+files and the configuration private. Never replace them with another user's data.
+For support provide build/mod versions and redacted logs, not a complete private
+configuration/ban directory. BepInEx log locations/settings depend on your loader.
 
-- Opt-in **Public Hosting**, OFF by default on a fresh installation.
-- **Public Lobbies** browser with player counts, Join, Refresh, and approximately 30-second automatic refresh.
-- Only explicitly advertised waiting lobbies are listed; public listings are withdrawn when matches begin.
-- Host-only **Manage Players** screen showing connected players and host status.
-- **Kick** a selected player without banning them.
-- **Ban** a player with confirmation, persist that host-local ban, and reject future gameplay connections by the banned Steam identity.
-- **Manage Bans** and individually **Unban** players.
-- Moderation is available to hosts even with Public Hosting OFF; ordinary private/friends game flows remain intended to work normally.
-- Uses Rat Game's existing installed UI assets and components; no generated art or other game assets.
+SUPPORTED PAIR / PRIVATE-CANDIDATE UPGRADE
+The supported public pair is Public Matchmaking 0.3.0 + Rat Speak 0.1.0.
+Rat Speak 0.1.0 also accepts the exact audited PM dev.5 assembly. Unknown PM
+assemblies are refused. Old Rat Speak dev.4 does not recognize rebuilt PM 0.3.0;
+when upgrading both mods, replace both DLLs with the game closed before launching.
+Do not disable or patch out guards. These ZIPs do not bundle or require each
+other. Existing protocol, matchmaking/Community Activity/Hangout/moderation,
+voice policies and local ban/config formats are preserved.
 
-## Installation and upgrade
+## Changes and validation
 
-**Requirements:** Windows x64 Steam Rat Game, checked against game build **26403247**, and **BepInEx 5.4.23.5 Windows x64**. Other platforms, game builds, and loader versions are unverified. The **v0.2.0 ZIP contains the plugin, not a bundled BepInEx loader**.
+Public Matchmaking 0.3.0 - Stable
+Author: Madara. MIT license. Steam build 27255890.
 
-1. **Close Rat Game** completely. In Steam, use **Rat Game → Manage → Browse local files** to open its installation directory.
-2. **First-time installation:** Install [BepInEx 5.4.23.5 Windows x64](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) into the Rat Game folder, following the loader's instructions. If BepInEx is already installed, do not overwrite another working loader.
-3. Download and extract the **v0.2.0 release ZIP** to a temporary folder.
-4. Back up any old `RatGamePublicMatchmaking.dll` outside `BepInEx/plugins`.
-5. Copy `BepInEx/plugins/RatGamePublicMatchmaking/RatGamePublicMatchmaking.dll` from the ZIP to the corresponding location in Rat Game's installation directory, replacing the previous mod DLL if present.
-6. **Keep existing configuration and banlists.** The ZIP does not contain replacements for them. Ensure there is only one installed copy of this mod's DLL under `plugins`.
-7. Start Rat Game **from Steam**. Look for **Public Hosting**, **Public Lobbies**, **Manage Players**, and **Manage Bans** where applicable.
+Promoted from the author's successfully live-tested dev.5 candidate.
+Gameplay implementations, protocols, compatibility guards and safety cleanup
+are frozen. Updated production versions/author/release metadata and sanitized
+debug paths. Detailed diagnostics default OFF; troubleshooting options remain.
+Retains tested matchmaking, Community Activity, Hangout, native UI, local
+moderation, backward metadata compatibility and Steam-build refusal behavior.
 
-See [INSTALL.txt](INSTALL.txt) for detailed instructions and [UNINSTALL.txt](UNINSTALL.txt) for removal guidance.
+VALIDATION SCOPE
+The author reports successful two-player live multiplayer testing on Steam build
+27255890 with Public Matchmaking dev.5 and Rat Speak dev.4, including combined
+operation and Rat Speak replacement with both host-Chef and remote-Chef roles.
+These public rebuilds freeze those gameplay implementations. Changes are release
+metadata, opt-in diagnostic logging, and the exact PM release identity added to
+Rat Speak's existing compatibility guard. Final regression, native patch
+initialization and coexistence checks were performed offline on these rebuilds;
+the public rebuilds have not had a separate live multiplayer session.
 
-## Using the mod
+## Known limitations and unverified scenarios
 
-Enable **Public Hosting** and host normally to advertise a waiting lobby. Other mod users can join through **Public Lobbies**. The host can use **Manage Players** to Kick or Ban a remote player and **Manage Bans** to Unban accounts. A Kick does not create a ban; bans are local to the host, not global across Rat Game.
+PUBLIC MATCHMAKING LIMITATIONS
+Community Activity reports nearby, same-build Steam-discovered lobbies and their
+human membership; it is not a global online-player census. Queries are scoped,
+limited (up to 50 results per query) and refreshed periodically (about 30 seconds).
+Listings can become stale; joinability is rechecked. Active/full rows are
+informational rather than a promise that a new player may join. Steam discovery
+and native join callbacks can be delayed. A callback that never settles may
+require a normal game restart; overlapping requests are not forced as recovery.
+Text added by the mod uses English fallback. Bans are local to the host, not a
+global ban service. Three-peer moderation isolation, ban persistence/rejoin and
+unban across restart, adversarial identities, concurrent last-slot joins, genuine
+foreign-build peers, mixed-mode concurrent hosts and failure injection still need
+dedicated live coverage beyond the reported session. Private/friend mode behavior
+is retained, but discovery withdrawal is not a guarantee that no prior lobby
+metadata remains cached or that someone cannot observe your Steam presence.
 
-## Testing and known limitations
+REMAINING MULTIPLAYER COVERAGE
+The reported two-player tests do not establish exhaustive coverage of: three or
+more peers; multiple simultaneous remote speakers/Chefs; reconnects, host loss,
+role/death/spectator handoffs at every transition; long sessions; packet loss,
+latency/network recovery; Steam outages; all maps/themes/modes/locales/resolutions;
+all native invites and stock-client permutations; or unrelated mod combinations.
+Expanded Lobbies, Multi-Chef and NPC/Robo Rats combinations are unverified.
+Offline models/native checks are not live acceptance for these cases.
 
-**November 22, 2026:** During live multiplayer testing with Eric, Kick, Ban, and Unban were reported working as intended on two Steam accounts. An unrelated third player discovered the public lobby and joined for two games — the project's first reported organic public matchmaking session.
+## License and disclosure
 
-These participant-confirmed observations do **not** establish exhaustive compatibility. Host-restart ban persistence, every invitation/reconnect scenario, simultaneous network races, full bystander isolation, physical controller navigation, and other game/mod versions remain unverified. The published 0.2.0 DLL differs from the tested development DLL only in version metadata and startup version text according to release preparation checks; the stamped stable build itself was not separately live-tested.
+AI USAGE DISCLOSURE
+Madara is the author of this unofficial community mod. OpenAI Codex assisted
+programming, compatibility analysis, debugging, testing and documentation.
+No AI-generated artwork or third-party asset packs are included. Native game
+UI and audio are provided by the installed game and are not redistributed.
+This mod is not endorsed by Sokpop. The MIT license covers this mod's code and
+documentation, not Rat Game, Unity, BepInEx or other third-party components.
 
-Release preparation reported a warning-free build, **176 offline regression checks**, **25 harness checks**, **30 Harmony target validations**, and **58 package checks**. Offline checks are not substitutes for live multiplayer testing.
+Asset: `PublicMatchmaking-0.3.0.zip`
 
-Please report issues with game build, mod version, reproduction steps, and relevant logs, after removing any private information. Current testing scope and remaining checks are documented in [Validation/TEST-SUMMARY.txt](Validation/TEST-SUMMARY.txt); see the [v0.2.0 release notes](https://github.com/DarthMadara/RatGamePublicMatchmaking/releases/tag/v0.2.0) for the current version.
+SHA256: `E7BF4E2D11FEA06900A6FB48768A65C20F31482C1F5BFE69C9A7E37264DE3DCB`
 
-## Source code and building
+No game assets, loader dependencies, logs, configs, bans, source, symbols or executables besides the required mod DLL are bundled.
 
-- [C# source and project](Source/RatGamePublicMatchmaking/src/)
-- [Offline tests](Source/RatGamePublicMatchmaking/tests/)
-- [Build instructions](Source/RatGamePublicMatchmaking/BUILDING.txt)
-- [License](Source/RatGamePublicMatchmaking/LICENSE.txt)
 
-The source on `main` is synchronized with **v0.2.0**, including host moderation, persistent local bans, native UI, regression tests, and Harmony validation. It targets the same implementation as the published release. Build using your own installed Rat Game and BepInEx references; no proprietary assemblies or assets are included.
-
-## AI Usage Disclosure
-
-OpenAI Codex assisted with programming, debugging, and code review for this mod. **No AI-generated artwork, textures, 3D models, audio, or other game assets were created or used.** The mod reuses UI elements and assets from the player's existing Rat Game installation; those game assets are not newly generated or redistributed as original artwork.
-
-## Credits and disclaimer
-
-Created by **Madara**. Rat Game is developed by **Sokpop Collective**. This is an unofficial community modification **not affiliated with or endorsed by Sokpop Collective**. No proprietary Rat Game assets or game assemblies are included in the mod package.
-
-Original mod code is under the [MIT License](LICENSE.txt). Third-party components retain their own licenses.
+Source code and build instructions: [BUILDING.md](BUILDING.md).
